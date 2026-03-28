@@ -1,0 +1,17 @@
+.btn-primary {
+  display: inline-block;
+  padding: 15px 35px;
+  color: white;
+  background: linear-gradient(135deg, var(--violet-fonce), var(--bleu-electrique));
+  border-radius: 50px;
+  font-family: 'Roboto', sans-serif;
+  font-weight: bold;
+  font-size: 18px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 229, 255, 0.4);
+  color: white;
+}
